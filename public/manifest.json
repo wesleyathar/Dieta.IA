@@ -1,0 +1,23 @@
+{
+  "name": "Prato Macro - Análise Nutricional Inteligente",
+  "short_name": "Prato Macro",
+  "description": "Fotografe suas refeições e receba estimativas auditáveis de calorias e macros baseadas na tabela TACO.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
